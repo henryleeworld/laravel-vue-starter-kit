@@ -39,7 +39,7 @@ $ php artisan test
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/FhcgbYr.png)
+![](https://i.imgur.com/xQM0eiH.png)
 > 檢查程式碼是否如預期般執行
 
 ![](https://i.imgur.com/omBj1Cv.png)
